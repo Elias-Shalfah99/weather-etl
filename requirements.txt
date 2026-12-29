@@ -1,0 +1,6 @@
+requests>=2.31
+pandas>=2.1
+SQLAlchemy>=2.0
+python-dotenv>=1.0
+# Only needed if you use PostgreSQL (SQLite needs nothing extra):
+psycopg2-binary>=2.9
